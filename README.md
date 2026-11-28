@@ -47,3 +47,6 @@ This is a **concept and business design** from a hackathon, not a built product.
 
 ## Team
 Team project by UCLan Cyprus students for the PREVENT Hackathon.
+
+## Files
+- [PREVENT_Project.docx](PREVENT_Project.docx): full project report (business model canvas, partners, app UI design, pricing)
